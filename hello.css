@@ -9,9 +9,7 @@ body {
 
 
 .form-wrapper{
-    position: relative;
     width: 360px;
-    transition: background 0.6s ease;
     position: relative;
     padding: 50px 80px 60px 50px;
     background: fff;
@@ -44,8 +42,6 @@ form{
     display: flex;
     flex-direction: column;
     align-items: center;
-    transform: translateX(0);
-    transition: opacity 0.5s ease, transform 0.5s ease;
 }
 
 .switch{
@@ -83,8 +79,6 @@ form{
     cursor: pointer;
     box-shadow: 4px 4px 8px #bebebe,
                 -4px -4px 8px #ffffff;
-    transition: 0.3s ease all;
-    display: block;
     margin: 20px auto 0 auto;
 }
 
@@ -105,13 +99,12 @@ form{
     outline: none;
     box-shadow: inset 4px 4px 8px #bebebe,
                 inset -4px -4px 8px #ffffff;
-    transition: 0.3s ease all;
 }
 
 .form-group input:focus {
     box-shadow: inset 2px 2px 4px #b3b3b3,
                 inset -2px -2px 4px #ffffff,
-                0 0 2px #2ecc71;
+                0 0 4px blueviolet;
 }
 
 .form-group label{
@@ -121,15 +114,15 @@ form{
     color: #777;
     font-size: 16px;
     pointer-events: none;
-    transition: 0.3s ease all;
+    transition: 0.7s ease all;
 }
 
 .form-group input:focus + label,
 .form-group input:valid + label{
-    top: -10px;
-    left: 10px;
-    font-size: 13px;
-    color: #2ecc71;
+    top: -8px;
+    left: 15px;
+    font-size: 12px;
+    color: blueviolet;
     background: #e0e0e0;
     padding: 0 6px;
     box-shadow: 2px 2px 4px #b3b3b3,
