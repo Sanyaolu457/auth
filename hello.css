@@ -1,0 +1,137 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #eeeeeefb,  #ffffffce);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+
+.form-wrapper{
+    position: relative;
+    width: 360px;
+    transition: background 0.6s ease;
+    position: relative;
+    padding: 50px 80px 60px 50px;
+    background: fff;
+    border-radius: 20px;
+    box-shadow: 10px 10px 20px #b3b3b3,
+                -10px -10px 20px #ffffff;
+    overflow: hidden;
+}
+
+#toggle{
+    display: none;
+}
+
+.login{
+    display: none;
+    position: absolute;
+    top: 20%;
+}
+
+#toggle:checked ~ .login{
+    display: block;
+}
+
+
+#toggle:checked ~ .signup{
+    display: none;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transform: translateX(0);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.switch{
+    color: blueviolet;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.form-wrapper h2{
+    text-align: center;
+    margin-bottom: 40px;
+    color: #777;
+}
+
+.form-wrapper button:hover{
+    box-shadow: 2px 2px 4px #bebebe,
+                -2px -2px 4px #ffffff;
+    transform: translateY(-2px);
+}
+
+.form-wrapper span{
+    display: block;
+    color: black;
+}
+
+
+.form-wrapper button{
+    width: 50%;
+    padding: 14px 12px;
+    border: none;
+    border-radius: 12px;
+    color: #fff;
+    background: blueviolet;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 4px 4px 8px #bebebe,
+                -4px -4px 8px #ffffff;
+    transition: 0.3s ease all;
+    display: block;
+    margin: 20px auto 0 auto;
+}
+
+.form-group{
+    position: relative;
+    width: 300px;
+    margin-bottom: 30px;
+}
+
+.form-group input{
+    width: 100%;
+    padding: 14px 12px;
+    border: none;
+    border-radius: 12px;
+    color: #333;
+    background: #e0e0e0;
+    font-size: 16px;
+    outline: none;
+    box-shadow: inset 4px 4px 8px #bebebe,
+                inset -4px -4px 8px #ffffff;
+    transition: 0.3s ease all;
+}
+
+.form-group input:focus {
+    box-shadow: inset 2px 2px 4px #b3b3b3,
+                inset -2px -2px 4px #ffffff,
+                0 0 2px #2ecc71;
+}
+
+.form-group label{
+    position: absolute;
+    top: 30%;
+    left: 14px;
+    color: #777;
+    font-size: 16px;
+    pointer-events: none;
+    transition: 0.3s ease all;
+}
+
+.form-group input:focus + label,
+.form-group input:valid + label{
+    top: -10px;
+    left: 10px;
+    font-size: 13px;
+    color: #2ecc71;
+    background: #e0e0e0;
+    padding: 0 6px;
+    box-shadow: 2px 2px 4px #b3b3b3,
+                -2px -2px 4px #ffffff;
+}
